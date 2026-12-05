@@ -7,8 +7,8 @@ public class NaiveInventory implements Inventory {
 
 	private static final int INITIAL_CAPACITY = 100;
 
-	private Collectible[] mCollectibles = new Collectible[];
-	private int mCurrentCount = 0;
+	private Collectible[] mCollectibles;
+	private int mCurrentCount;
 
 	public NaiveInventory() {
 		this.mCollectibles = new Collectible[INITIAL_CAPACITY];
@@ -40,7 +40,7 @@ public class NaiveInventory implements Inventory {
 
 	@Override
 	public int getCurrentCount() {
-		return this.mCurrentCount;;
+		return this.mCurrentCount;
 	}
 
 	// Returns the array of Collectibles that is stored in the field of this class
