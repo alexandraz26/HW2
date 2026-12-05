@@ -152,7 +152,7 @@ public class BigramModel {
         vocWriter.write(mVocabulary.length + " words");
         vocWriter.newLine();
         for (int i = 0; i <mVocabulary.length; i++) {
-            vocWriter.write(i + " + " + mVocabulary[i]);
+            vocWriter.write(i + ", " + mVocabulary[i]);
             vocWriter.newLine();
         }
         vocWriter.close();
@@ -161,7 +161,7 @@ public class BigramModel {
         for (int i = 0; i < mBigramCounts.length; i++) {
             for (int j = 0; j < mBigramCounts[i].length; j++) {
                 if (mBigramCounts[i][j] > 0 ){
-                    countsWriter.write(i +"," + j + ":" + mBigramCounts[i][j]);
+                    countsWriter.write(i + ", " + j + ":" + mBigramCounts[i][j]);
                     countsWriter.newLine();
 
                                 }
